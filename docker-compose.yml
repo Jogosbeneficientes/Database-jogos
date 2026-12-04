@@ -1,0 +1,5 @@
+# Configure aqui o serviço do banco escolhido pelo projeto.
+# Exemplo de estrutura (adicione image, ports, volumes e environment):
+# services:
+#   database:
+#     image: <imagem-do-banco>
